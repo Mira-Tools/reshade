@@ -1,3 +1,15 @@
+<p align="center">
+  <img src=".github/mira.svg" alt="ReShade 图标" width="144" />
+</p>
+
+<h1 align="center">ReShade</h1>
+
+<p align="center">
+  为 Mira 的 RenoDX 画质增强组件提供后处理运行库和插件接口。
+</p>
+
+---
+
 ReShade
 =======
 
